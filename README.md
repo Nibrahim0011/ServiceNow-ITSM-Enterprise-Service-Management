@@ -68,7 +68,9 @@ The simulated remediation involved rebuilding the Outlook profile and removing a
 
 ### Screenshot
 
-<!-- Insert completed incident screenshot with work notes and resolution information here. -->
+![Incident resolution validation](./incident-resolution-validation.png)
+
+*Screenshot shows the resolution validation stage; final work notes and closure evidence are not pictured.*
 
 ### Business Value
 
@@ -117,7 +119,7 @@ A self-service catalog item designed to allow employees to request new or replac
 
 ### Screenshot
 
-![New Laptop Request configuration](screenshots/service-catalog.png)
+![New Laptop Request configuration](./service-catalog.png)
 
 ### Business Value
 
@@ -176,7 +178,7 @@ Implementation, review, and closure were outside the scope of this exercise.
 
 ### Screenshot
 
-![Approved and scheduled change request](screenshots/change-approval.png)
+![Approved and scheduled change request](./change-approval.png)
 
 ### Business Value
 
@@ -206,9 +208,9 @@ Three ServiceNow reports were developed to demonstrate operational visibility, i
 | Priority 3 — Moderate | 1 |
 | Total | 1 |
 
-![Incident Volume by Priority](screenshots/incident-volume-by-priority.png)
+![Incident Volume by Priority](./incident-volume-by-priority.png)
 
-[View PDF Report](reports/incident-volume-by-priority.pdf)
+*PDF export retained locally; not uploaded to this repository.*
 
 ### Business Value
 
@@ -227,9 +229,9 @@ The Incident Volume by Priority report supports the monitoring and analysis of i
 | Metric | Resolve Time |
 | Filter | State = Resolved OR Closed |
 
-![Mean Time to Resolution](screenshots/mean-time-to-resolution.png)
+![Mean Time to Resolution](./mean-time-to-resolution.png)
 
-[View PDF Report](reports/mean-time-to-resolution.pdf)
+*PDF export retained locally; not uploaded to this repository.*
 
 ### Business Value
 
@@ -246,9 +248,9 @@ Mean Time to Resolution measures how long incidents take to resolve and allows I
 | Group By | Assigned To |
 | Aggregation | Count |
 
-![Incidents by Assigned Agent](screenshots/open-incidents-by-assigned-agent.png)
+![Incidents by Assigned Agent](./open-incidents-by-assigned-agent.png)
 
-[View PDF Report](reports/open-incidents-by-assigned-agent.pdf)
+*PDF export retained locally; not uploaded to this repository.*
 
 ### Business Value
 
@@ -327,22 +329,14 @@ The reporting exercises demonstrated that appropriate filters, aggregation metho
 ## 📁 Repository Structure
 
 ```
-ServiceNow-ITSM-Portfolio/
-│
+ServiceNow-ITSM-Enterprise-Service-Management/
 ├── README.md
-│
-├── screenshots/
-│   ├── incident-resolution.png
-│   ├── service-catalog.png
-│   ├── change-approval.png
-│   ├── incident-volume-by-priority.png
-│   ├── mean-time-to-resolution.png
-│   └── open-incidents-by-assigned-agent.png
-│
-└── reports/
-    ├── incident-volume-by-priority.pdf
-    ├── mean-time-to-resolution.pdf
-    └── open-incidents-by-assigned-agent.pdf
+├── incident-resolution-validation.png
+├── service-catalog.png
+├── change-approval.png
+├── incident-volume-by-priority.png
+├── mean-time-to-resolution.png
+└── open-incidents-by-assigned-agent.png
 ```
 
 ## 🎥 Project Demonstration
